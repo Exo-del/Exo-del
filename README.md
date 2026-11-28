@@ -31,6 +31,10 @@
 - **Model:** XGBoost trained on real FAO fertilizer survey data, not synthetic data
 - **Extras:** Local explanations via llama.cpp, offline-first, Docker-ready
 
+### Writing
+
+**[SiliconPost](https://siliconpost.tech)** — independent technology publication covering AI, computing, software tools, and technical explainers.
+
 ### Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
