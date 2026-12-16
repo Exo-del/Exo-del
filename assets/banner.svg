@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Mohamed Alouhmy — Biology x ML builder">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00ff66" stroke-opacity="0.12" stroke-width="1" />
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="1" />
+      <stop offset="75%" stop-color="#000000" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="#050806" />
+  <rect width="1200" height="320" fill="url(#grid)" />
+  <rect x="0" y="0" width="1200" height="320" fill="url(#fade)" />
+
+  <rect x="48" y="52" width="4" height="120" fill="#00ff66" />
+
+  <text
+    x="76"
+    y="110"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+    font-size="46"
+    font-weight="700"
+    fill="#ffffff"
+    letter-spacing="-1"
+  >MOHAMED ALOUHMY</text>
+
+  <text
+    x="76"
+    y="150"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+    font-size="18"
+    fill="#00ff66"
+    letter-spacing="2"
+  >BIOLOGY x ML BUILDER</text>
+
+  <text
+    x="76"
+    y="182"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+    font-size="15"
+    fill="#9fb3a4"
+  >Real data over toy datasets - local models on constrained hardware - sources you can check.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#6b7d70">
+    <text x="76" y="236">CASABLANCA, MOROCCO</text>
+    <text x="76" y="260">GITHUB.COM/EXO-DEL</text>
+    <text x="76" y="284">EXO-DEL.GITHUB.IO</text>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#00ff66" text-anchor="end">
+    <text x="1152" y="236">SILICONPOST.TECH</text>
+    <text x="1152" y="260">ORCID 0009-0000-4305-4154</text>
+    <text x="1152" y="284">FSAC / HASSAN II</text>
+  </g>
+
+  <rect x="48" y="300" width="1104" height="2" fill="#00ff66" fill-opacity="0.35" />
+</svg>

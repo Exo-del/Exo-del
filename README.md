@@ -1,60 +1,79 @@
-<h1 align="center">Louhmiwaslost</h1>
-
 <p align="center">
-  <em>Biology undergraduate · Python builder · Real data over toy datasets</em>
+  <img src="assets/banner.svg" alt="Mohamed Alouhmy — Biology x ML builder" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Exo-del/SeedBrain-CRS/releases">
-    <img src="https://img.shields.io/github/v/release/Exo-del/SeedBrain-CRS?style=flat-square&label=SeedBrain" alt="SeedBrain Release">
+    <img src="https://img.shields.io/github/v/release/Exo-del/SeedBrain-CRS?style=flat-square&label=SeedBrain&color=00ff66" alt="SeedBrain release" />
   </a>
   <a href="https://orcid.org/0009-0000-4305-4154">
-    <img src="https://img.shields.io/badge/ORCID-0009--0000--4305--4154-a6ce39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID">
+    <img src="https://img.shields.io/badge/ORCID-0009--0000--4305--4154-a6ce39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" />
   </a>
-  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/MIT-License-green?style=flat-square" alt="MIT">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/MIT-License-green?style=flat-square" alt="MIT licensed" />
+  <img src="https://img.shields.io/badge/site-exo--del.github.io-00ff66?style=flat-square" alt="Portfolio" />
 </p>
 
----
+```text
+$ whoami
+name        Mohamed Alouhmy
+handle      @alouhmy_was_lost / Exo-del
+role        Editor & publisher, SiliconPost
+studies     Biology, FSAC — Université Hassan II de Casablanca
+base        Casablanca, Morocco
+builds      Python · XGBoost · llama.cpp · FastAPI · local-first tooling
+principles  real data over toy datasets · measure it, then ship it
+```
 
-### About
+### What I build
 
-- 🌱 Biology student at FSAC, Université Hassan II de Casablanca
-- 🤖 Building **SeedBrain-CRS** — crop recommendation from real FAO soil + climate data (2,900 samples, 29 crops, 83% real-world accuracy)
-- 🐍 Learning Python by shipping complete projects: GUI, packaging, Docker, CI
-
-### Featured
-
-**[SeedBrain-CRS](https://github.com/Exo-del/SeedBrain-CRS)** — AI-powered crop recommendation desktop app
-
-- **Input:** N/P/K, temperature, humidity, rainfall, pH → **Output:** best crop to grow
-- **Model:** XGBoost trained on real FAO fertilizer survey data, not synthetic data
-- **Extras:** Local explanations via llama.cpp, offline-first, Docker-ready
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [SeedBrain-CRS](https://github.com/Exo-del/SeedBrain-CRS) | Crop-recommendation desktop app: XGBoost on real FAO soil and climate data (2,900 samples, 29 crops, 83% accuracy), with local GGUF explanations through llama.cpp. | Python, XGBoost, CustomTkinter, llama.cpp, Docker |
+| [fsac-wrapper](https://github.com/Exo-del/fsac-wrapper) | Unofficial local wrapper around the FSAC faculty website: FastAPI backend, vanilla JS academic UI, live faculty data, static course pages, media proxy. | Python, FastAPI, Vanilla JS |
+| [Exo-del](https://github.com/Exo-del/Exo-del) | This profile — the one place where the writing, the ORCID record and the public work meet. | Markdown, GitHub Pages |
+| [exo-del.github.io](https://exo-del.github.io/) | Portfolio site: public projects, sites and what I am working on. | HTML, CSS, JS |
 
 ### Writing
 
-**[SiliconPost](https://siliconpost.tech)** — independent technology publication covering AI, computing, software tools, and technical explainers.
+**[SiliconPost](https://siliconpost.tech)** — independent technology publication covering AI, computing and
+hardware, software tools and technical explainers. Every claim links to a source you can check.
+
+- [Why Anthropic Just Banned Claude From Breaking Encryption](https://siliconpost.tech/articles/anthropic-cryptanalysis-ban-explained/)
+- [How to Actually Use LLMs Locally](https://siliconpost.tech/articles/run-llms-locally/)
+- [The Four Standards Your AI Agent Is Actually Made Of](https://siliconpost.tech/articles/interoperable-context-agent-portability-explained/)
+- [iPhone 18 Chips Explained: A20 Pro, C2 and N1](https://siliconpost.tech/articles/iphone-18-chips-explained-a20-pro-c2-n1/)
+- [Top 3 Claude Code Alternatives (Free)](https://siliconpost.tech/articles/top-3-claude-code-alternatives-free/)
+
+### Now
+
+- **Shipping** — SiliconPost, one sourced article at a time.
+- **Studying** — biology at FSAC, with a growing bias toward bioinformatics.
+- **Running** — local models on constrained hardware: llama.cpp, GGUF, CPU-first inference.
+- **Poking at** — Linux drivers, kernel modules, and inference paths that are supposed to be slow.
 
 ### Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square)
-![CustomTkinter](https://img.shields.io/badge/CustomTkinter-0097E6?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![llama.cpp](https://img.shields.io/badge/llama.cpp-000000?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+| Area | Tools |
+| --- | --- |
+| Languages | Python, JavaScript, Bash, SQL |
+| ML | XGBoost, scikit-learn, Hugging Face, GGUF, llama.cpp |
+| Interfaces | CustomTkinter, vanilla JS, Astro |
+| Systems | Linux, NVIDIA drivers, DKMS, OpenCL, performance tuning |
+| Infra | Docker, GitHub Actions, Cloudflare Pages, FastAPI |
 
-```
-Python          XGBoost         CustomTkinter
-Docker          llama.cpp       GitHub Actions
-```
+### Contact
 
-### Currently exploring
-
-- Efficient inference with llama.cpp on constrained hardware
-- Linux systems — drivers, kernel modules, performance tuning
-- More projects grounded in real datasets
+| | |
+| --- | --- |
+| Email | [louhmiwaslost@gmail.com](mailto:louhmiwaslost@gmail.com) |
+| Portfolio | [exo-del.github.io](https://exo-del.github.io/) |
+| Publication | [siliconpost.tech](https://siliconpost.tech) |
+| Professional | [linkedin.com/in/mohamed-alouhmy-20a148266](https://www.linkedin.com/in/mohamed-alouhmy-20a148266/) |
+| Research | [ORCID 0009-0000-4305-4154](https://orcid.org/0009-0000-4305-4154) |
 
 ---
 
-📍 Casablanca, Morocco · 🎓 ORCID: [0009-0000-4305-4154](https://orcid.org/0009-0000-4305-4154)
+<p align="center">
+  <sub>Casablanca, Morocco · <code>exo-del.github.io</code> · built by hand</sub>
+</p>
